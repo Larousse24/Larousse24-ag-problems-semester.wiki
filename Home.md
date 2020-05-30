@@ -4,9 +4,9 @@ Data collection methods.
 Column names details Plot ID is an ID given to the plots in order to identify them.
 Block: TREC is divided into several blocks from 1 to 18. 4 of them were used to establish the experiments, which are block 1,4,14, and 15.
 PlotName: Those names were given based on the site and the treatments associated.
-SiteName is the name given of the sites VF(vegetable field),HH(),OC(),FO() based on the surrounding area of the plots. 
+SiteName is the name given of the sites VF(vegetable field),HH(Hardwood Hummocks),OC(Old Collection),FO(Open Field) based on the surrounding area of the plots. 
 CropTrt is the different crops treatments that are assigned for the experiments(SH,SS,VB,SSSH,SSVB,SHVB). 
-SiteNum is the number assigned to site based on the site name(FO,1;HH,3;OC,4;FO,2).
+SiteNum is the number assigned to site based on the site name(FV,1;HH,3;OC,4;FO,2).
 RowNumber is the number of row. 
 Season is the period of time the experiment was running(summer). 
 SamplingDate is the date that the samples were collected. 
